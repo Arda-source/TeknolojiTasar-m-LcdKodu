@@ -1,0 +1,2 @@
+# TeknolojiTasarım-LcdKodu
+Dönem projesi.
